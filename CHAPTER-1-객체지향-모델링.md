@@ -36,27 +36,32 @@
 여러 사람이 모였을 때 일을 좀 더 효과적으로 처리할 수 있듯이 다수의 클래스가 모인 시스템
 이 훨씬 더 효율적이기 때문이다.
 
-![image](https://user-images.githubusercontent.com/24932090/63006052-b1566580-beb8-11e9-9858-a21c493c57e4.png)
+![image](https://user-images.githubusercontent.com/24932090/63006052-b1566580-beb8-11e9-9858-a21c493c57e4.png)  
 ![image](https://user-images.githubusercontent.com/24932090/63006105-ccc17080-beb8-11e9-88d5-c215175509fc.png)
 
 #### 일반화 관계
 
 ![image](https://user-images.githubusercontent.com/24932090/63006209-07c3a400-beb9-11e9-87b5-36842bc3bce1.png)
 
-#### 집합 관계
+#### 인터페이스와 실체화 관계
 
-![image](https://user-images.githubusercontent.com/24932090/63006297-304b9e00-beb9-11e9-8dbd-ebf81b00c7b4.png)
+![image](https://user-images.githubusercontent.com/24932090/63008328-5f640e80-bebd-11e9-8b6a-95053912f0d1.png)
 
 #### 의존 관계
 
 일반적으로 한 클래스가 다른 클래스를 사용하는 경우는 다음과 같이 3가지가 있다.
 
-• 클래스의 속성에서 참조할 때
-• 연산의 인자로 사용될 때
-• 메서드 내부의 지역 객체로 참조될 때
+* 클래스의 속성에서 참조할 때
+* 연산의 인자로 사용될 때
+* 메서드 내부의 지역 객체로 참조될 때
 
+![image](https://user-images.githubusercontent.com/24932090/70038190-3649c400-15fb-11ea-8fd4-2e3fe2f7f7f6.png)  
 ![image](https://user-images.githubusercontent.com/24932090/63008279-4196a980-bebd-11e9-9210-8b949395640c.png)
 
-#### 인터페이스와 실체화 관계
+#### 집합 관계
+집합 관계는 UML 연관 관계의 특별 경우로 전체와 부분의 관계를 명확하게 명시하고자 할 때 사용한다.  
+집약 관계는 한 객체가 다른 객체를 포함하는 것을 나타낸다.  
+‘전체’，‘부분’과의 관계며 ‘전체’를 가리키는 클래스 방향에 빈 마름모로 표시한다.  
+컴퓨터와 컴퓨터 부품이 예제로 등장하였다.
 
-![image](https://user-images.githubusercontent.com/24932090/63008328-5f640e80-bebd-11e9-8b6a-95053912f0d1.png)
+![image](https://user-images.githubusercontent.com/24932090/63006297-304b9e00-beb9-11e9-8dbd-ebf81b00c7b4.png)
